@@ -116,6 +116,19 @@ h3 { font-size: 26px; line-height: 1.2; font-weight: 600; margin: 0 0 10px; lett
 .stream li.quiet { color: var(--muted); font-size: 13px; }
 .stream li.empty { color: var(--muted); border: 0; }
 
+.event-q { margin: 0 0 4px; font-weight: 600; line-height: 1.35; }
+.event-dates { margin: 0 0 10px; font: 400 12px var(--mono); color: var(--muted); min-height: 1em; }
+.board { list-style: none; margin: 0 0 10px; padding: 8px 0 0; border-top: 1px solid var(--rule); font-size: 13px; }
+.board li { display: grid; grid-template-columns: 1fr auto 64px; gap: 8px; padding: 2px 0; }
+.board b { font: 600 13px var(--mono); }
+.board em { font: 400 12px var(--mono); color: var(--muted); font-style: normal; text-align: right; }
+.role rect { fill: #fff; stroke: var(--muted); stroke-width: 1.5; stroke-dasharray: 4 3; transition: fill .2s, stroke .2s; }
+.role text { font: 600 14px var(--mono); fill: var(--muted); text-anchor: middle; }
+.role.on rect { fill: #fff3d4; stroke: var(--signal); stroke-dasharray: none; }
+.role.on text { fill: var(--ink); }
+.stream li.report { color: var(--ink); background: var(--paper); padding: 4px 6px; }
+.stream li.role-line { color: var(--muted); font-size: 13px; }
+.weights { font: 400 12px/1.6 var(--mono); color: var(--muted); margin: 0 0 6px; }
 .fine { font-size: 14px; color: var(--muted); margin: 14px 0 0; max-width: 80ch; }
 
 /* diagram */
